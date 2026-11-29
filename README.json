@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-20T18:16:40Z",
-            "open_issues": 68,
+            "open_issues": 69,
             "owner": "joke2k",
             "repo": "faker",
-            "stars": 19506,
+            "stars": 19507,
             "topics": [
               "dataset",
               "fake",
@@ -50,7 +50,7 @@
             "open_issues": 63,
             "owner": "Data-Centric-AI-Community",
             "repo": "fg-data-synthetic",
-            "stars": 1661,
+            "stars": 1660,
             "topics": [
               "datageneration",
               "datagenerator",
@@ -473,7 +473,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:07:47.049Z",
+    "last_updated": "2026-11-29T09:02:02.932Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome synthetic data tools (open source and commercial).",
