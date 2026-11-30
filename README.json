@@ -16,7 +16,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-20T18:16:40Z",
-            "open_issues": 69,
+            "open_issues": 70,
             "owner": "joke2k",
             "repo": "faker",
             "stars": 19507,
@@ -110,8 +110,8 @@
             "id": 110606051,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T16:36:58Z",
-            "open_issues": 54,
+            "last_commit": "2026-11-30T00:34:14Z",
+            "open_issues": 55,
             "owner": "sdv-dev",
             "repo": "Copulas",
             "stars": 659,
@@ -473,7 +473,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:02:02.932Z",
+    "last_updated": "2026-11-30T10:12:17.524Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome synthetic data tools (open source and commercial).",
